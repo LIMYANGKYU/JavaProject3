@@ -1,4 +1,4 @@
-package jungol.java.P8831;
+package jungol.p8831;
 
 public class Main {
     public static void main(String[] args) {

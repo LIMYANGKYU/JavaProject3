@@ -1,4 +1,4 @@
-package jungol1.q501;
+package jungol;
 
 public class Main {
     public static void main(String[] args) {
