@@ -1,0 +1,14 @@
+package p35;
+
+public class TextBlockExample {
+   public static void main(String[] args) {
+       String json = """
+       {
+           "name":"Java",
+               "version":25
+       }
+       """;
+       System.out.println(json);
+       System.out.println("탭\t문자, \"따옴표\"");
+   }
+}
