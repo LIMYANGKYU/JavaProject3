@@ -1,4 +1,4 @@
-package p29;
+package chap1.p29;
 
 
 public class VariableScopeExample {

@@ -1,4 +1,4 @@
-package p35;
+package chap1.p35;
 
 public class TextBlockExample {
    public static void main(String[] args) {
