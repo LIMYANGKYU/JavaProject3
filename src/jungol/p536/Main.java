@@ -1,22 +1,25 @@
-package jungol.p536;
+package jungol.java.p536;
 
 public class Main {
     public static void main(String[] args) {
-        int i = 1;
-        while (i <= 15) {
-            System.out.println(i);
-            i++;
+        // 1. for loop
+        for (int i = 1; i <= 15; i++) {
+            System.out.print(i + " ");
         }
+        System.out.println();
 
-        for (int j = 1; j <= 15; j++) {
-
-            System.out.println(j);
+        // 2. while loop
+        int j = 1;
+        while (j <= 15) {
+            System.out.print(j++ + " ");
+//            j++;
         }
+        System.out.println();
 
+        // 3. do ~ while loop
         int k = 1;
         do {
-            System.out.println(k++);
-        } while (k <= 15);
+            System.out.print(k + " ");
+        } while (k++ < 15);
     }
 }
-
