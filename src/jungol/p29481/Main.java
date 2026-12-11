@@ -1,3 +1,4 @@
+
 package jungol.p29481;
 
 import java.util.Scanner;
